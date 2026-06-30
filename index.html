@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Movie Catalog</h1>
+
+    <!-- <div></div> -->
+
+    <div class="form">
+      <input type="text" id="title" placeholder="Название фильма">
+      <input type="number" id="rating" placeholder="rating" min="1" max="10">
+      <button id="addBtn">Добавить</button>
+    </div>
+
+    <div id="loading"></div>
+    <div id="error"></div>
+
+    <div class="movies" id="movies"></div>
+  </div>
+</body>
+</html>
